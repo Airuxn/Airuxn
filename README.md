@@ -1,6 +1,6 @@
 # From HVAC field tech to software & robotics engineer
 
-Hi, I'm Michaël VH — I build AI products, robotics tools, and automation systems.
+Hi, I'm Michaël Vander Haegen — I build AI products, robotics tools, and automation systems.
 
 Everything I know about engineering is self-taught — from tinkering with the early internet as a kid, to building CS 1.6 maps as a teenager, to running my own web3 projects, ultimately leading me into a career switch to software & robotics engineer.
 
