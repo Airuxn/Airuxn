@@ -7,7 +7,7 @@ Everything I know about engineering is self-taught — from tinkering with the e
 Flipped careers in 2025: HVAC field tech → software & robotics engineer full-time. Turns out the curiosity for tech never left — I just changed the toolbox.
 
 Most work is private (company/client).
-Public projects are for educational use.
+Public projects are educational.
  
 Based in Belgium.
 
