@@ -30,7 +30,7 @@ Based in Belgium.
 - **Domains:** Android / Jetpack Compose, on-device LLMs, robotics / ROS2, FastAPI, Next.js, automation
 - **Tools:** GitHub Actions, CodeQL, Dependabot, Gradle, Vercel, Supabase, Inngest
 
-## Socials
+## Links
 
 - [Portofolio](https://portofolio.airux.tech)
 - [LinkedIn](https://www.linkedin.com/in/michaelvehash)
