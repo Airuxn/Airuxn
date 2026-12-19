@@ -32,5 +32,6 @@ Based in Belgium.
 
 ## Socials
 
+- [Portofolio](https://portofolio.airux.tech)
 - [LinkedIn](https://www.linkedin.com/in/michaelvehash)
 - [X / Twitter](https://x.com/michael_vehash)
