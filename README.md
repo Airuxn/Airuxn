@@ -20,7 +20,7 @@ Based in Belgium.
 | [unitree-robot-control-suite](https://github.com/Airuxn/unitree-robot-control-suite) | GTK3 lab control for Unitree G1 and GO2W-U5, including ROS 2, SLAM, camera streaming, and Inspire Hand. | Python, ROS2, GTK3 |
 | [Pocket-AI](https://github.com/Airuxn/Pocket-AI) | On-device LLM chat for arm64 Android, with local llama.cpp inference, photo attach, and optional web search. | Kotlin, C++, Python, Shell, Java, CMake |
 | [Airux-APK-Builder](https://github.com/Airuxn/Airux-APK-Builder) | Linux GUI that runs a local Expo EAS Android preview build and saves the APK. | Python, tkinter |
-| [Eburon Sight] | Camera-first scanner with spoken results for people with severe low vision: scan text or products and price labels, then see and hear what was found. ![Private volunteer work](https://img.shields.io/badge/Private-volunteer%20work-1f6feb) | TypeScript, React, Vite, Expo |
+| [Eburon Sight](https://sight.airux.tech/) | Camera-first scanner with spoken results for people with severe low vision: scan text or products and price labels, then see and hear what was found. ![Private volunteer work](https://img.shields.io/badge/Private-volunteer%20work-1f6feb) | TypeScript, React, Vite, Expo |
 | [AutoGTM] | B2B platform for ICP analysis, web-search leads, intro emails, and inbox replies through booking or break-up. ![Private personal project.](https://img.shields.io/badge/Private-personal%20project.-9a6700) | TypeScript, Next.js, Tailwind CSS, Prisma, Supabase, Inngest |
 
 ## Tech stack
