@@ -21,7 +21,7 @@ Based in Belgium.
 | [Pocket-AI](https://github.com/Airuxn/Pocket-AI) | On-device LLM chat for arm64 Android, with local llama.cpp inference, photo attach, and optional web search.<br><div align="right">![Open source](https://img.shields.io/badge/Open-source-238636)</div> | Kotlin, C++, Python, Shell, Java, CMake |
 | [Airux-APK-Builder](https://github.com/Airuxn/Airux-APK-Builder) | Linux GUI that runs a local Expo EAS Android preview build and saves the APK.<br><div align="right">![Open source](https://img.shields.io/badge/Open-source-238636)</div> | Python, tkinter |
 | [Eburon Sight](https://sight.airux.tech/) | Camera-first scanner with spoken results for people with severe low vision: scan text or products and price labels, then see and hear what was found.<br><div align="right">![Private volunteer work](https://img.shields.io/badge/Private-volunteer%20work-1f6feb)</div> | TypeScript, React, Vite, Expo |
-| [AutoGTM] | B2B platform for ICP analysis, web-search leads, intro emails, and inbox replies through booking or break-up.<br><div align="right">![Private personal project.](https://img.shields.io/badge/Private-personal%20project.-9a6700)</div> | TypeScript, Next.js, Tailwind CSS, Prisma, Supabase, Inngest |
+| [AutoGTM] | Automated B2B platform for ICP analysis, web-search leads, intro emails, and inbox replies through booking or break-up.<br><div align="right">![Private personal project.](https://img.shields.io/badge/Private-personal%20project.-9a6700)</div> | TypeScript, Next.js, Tailwind CSS, Prisma, Supabase, Inngest |
 
 ## Tech stack
 
